@@ -78,8 +78,8 @@ modules:
       - install -d "${FLATPAK_DEST}/extensions"
     sources:
       - type: archive
-        url: https://dukeworld.com/eduke32/synthesis/20260807-10669-ec5824db8/eduke32_src_20260807-10669-ec5824db8.tar.xz
-        sha256: f292e2c69f7f3453dd145d19ce1c114bd7136a8a9cf5b9b6641525fd53fa56c5
+        url: https://dukeworld.com/eduke32/synthesis/20261211-10676-1ca05156a/eduke32_src_20261211-10676-1ca05156a.tar.xz
+        sha256: fe2cfeaf1ba6e81aeb1b4c6813c4b438f9c8093f9bec2ce970bcc2760a12e411
         x-checker-data:
           type: html
           url: https://dukeworld.com/eduke32/synthesis/latest/
